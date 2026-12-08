@@ -1,0 +1,11 @@
+1. À quoi sert Git ?
+Git sert à suivre les modifications d'un projet et à conserver son historique.
+
+2. Quelle est la différence entre Git et GitHub ?
+Git est un logiciel de gestion de versions. GitHub est une plateforme en ligne qui permet d'héberger et de partager des projets.
+
+3. À quoi sert git add ?
+La commande git add permet de préparer les fichiers avant de les enregistrer.
+
+4. À quoi sert git commit ?
+La commande git commit permet d'enregistrer les modifications dans l'historique du projet.
